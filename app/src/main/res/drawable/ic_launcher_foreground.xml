@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hexagonal SG Monogram inspired by SG Home Logo -->
+    <!-- Top & Left S-hook -->
+    <path android:pathData="M54,23 L77,36 L77,46 L70,42 L70,40 L54,31 L37,40.5 L37,51.5 L60.5,64.5 L60.5,58 L54,54.5 L50,56.5 L45,53.5 L54,48 L67.5,55.5 L67.5,73.5 L54,81 L31,68 L31,58 L38,62 L38,64 L54,73 L60.5,69.5 L60.5,69 L30.5,52.5 L30.5,36.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="31"
+                android:startY="23"
+                android:endX="77"
+                android:endY="81"
+                android:type="linear">
+                <item android:color="#FF99F6FF" android:offset="0.0" />
+                <item android:color="#FF22D3EE" android:offset="0.45" />
+                <item android:color="#FF0284C7" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

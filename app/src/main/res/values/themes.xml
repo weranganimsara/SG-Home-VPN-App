@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.SGHomeVPN" parent="android:Theme.Material.NoActionBar" />
+</resources>
